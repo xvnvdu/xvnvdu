@@ -31,19 +31,19 @@
 <!--START_SECTION:waka-->
 
 ```go
-From: 18 September 2024 — To: 30 November 2026
+From: 18 September 2024 — To: 01 December 2026
 
 Daily Average Coding: 2 hrs 50 mins
-Total Time: 1,380 hrs 45 mins
+Total Time: 1,381 hrs 36 mins
 
 
 🤖 TOP 10 LANGUAGES I USE
-Go                   494 hrs 3 mins   ██████████████░░░░░░░░░░░░░░░░░░░░░░░░░░ 35.78 %
-Python               308 hrs 3 mins   ████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 22.31 %
-Other                80 hrs 45 mins   ██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 05.85 %
-HTML                 75 hrs 29 mins   ██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 05.47 %
+Go                   494 hrs 3 mins   ██████████████░░░░░░░░░░░░░░░░░░░░░░░░░░ 35.76 %
+Python               308 hrs 3 mins   ████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 22.30 %
+Other                80 hrs 47 mins   ██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 05.85 %
+HTML                 75 hrs 29 mins   ██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 05.46 %
 Text                 60 hrs 51 mins   █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 04.41 %
-Markdown             57 hrs 25 mins   █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 04.16 %
+Markdown             57 hrs 48 mins   █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 04.18 %
 CSS                  44 hrs 47 mins   █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 03.24 %
 Lua                  34 hrs 38 mins   █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 02.51 %
 SQL                  30 hrs 44 mins   ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 02.23 %
@@ -51,12 +51,12 @@ Typst                30 hrs 26 mins   ░░░░░░░░░░░░░░
 
 
 🪐 EDITORS                                                ⚙️ OPERATING SYSTEMS
-Neovim      971 hrs 30 mins   █████████░░░░░ 70.36 %      Linux       1,190 hrs 6 mins  ████████████░░ 86.19 %
-VS Code     395 hrs 54 mins   ████░░░░░░░░░░ 28.67 %      Windows     190 hrs 39 mins   █░░░░░░░░░░░░░ 13.81 %
+Neovim      972 hrs 21 mins   █████████░░░░░ 70.38 %      Linux       1,190 hrs 57 mins ████████████░░ 86.20 %
+VS Code     395 hrs 54 mins   ████░░░░░░░░░░ 28.66 %      Windows     190 hrs 39 mins   █░░░░░░░░░░░░░ 13.80 %
 PyCharm     9 hrs 17 mins     ░░░░░░░░░░░░░░ 00.67 %      
 Vim         2 hrs 43 mins     ░░░░░░░░░░░░░░ 00.20 %      🛠 CATEGORIES
-Claude Code 56 mins           ░░░░░░░░░░░░░░ 00.07 %      Coding         1,317 hrs 59 mins █████████████░ 95.45 %
-Unknown     23 mins           ░░░░░░░░░░░░░░ 00.03 %      Writing Docs   39 hrs 13 mins    ░░░░░░░░░░░░░░ 02.84 %
+Claude Code 56 mins           ░░░░░░░░░░░░░░ 00.07 %      Coding         1,318 hrs 27 mins █████████████░ 95.43 %
+Unknown     23 mins           ░░░░░░░░░░░░░░ 00.03 %      Writing Docs   39 hrs 36 mins    ░░░░░░░░░░░░░░ 02.87 %
                                                           Writing Tests  22 hrs 27 mins    ░░░░░░░░░░░░░░ 01.63 %
                                                           AI Coding      1 hr 4 mins       ░░░░░░░░░░░░░░ 00.08 %
 ```
