@@ -31,7 +31,7 @@
 <!--START_SECTION:waka-->
 
 ```go
-From: 18 September 2024 — To: 25 December 2026
+From: 18 September 2024 — To: 26 December 2026
 
 Daily Average Coding: 2 hrs 47 mins
 Total Time: 1,392 hrs 13 mins
